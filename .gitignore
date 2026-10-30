@@ -1,0 +1,47 @@
+# ========================================
+# LedgerLens - Git Ignore
+# ========================================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+key.txt
+*.pem
+*.key
+*credentials*.json
+*secret*.json
+*token*.json
+
+# Local n8n configuration and backups
+n8n-task-runners.json
+n8n-task-runners.backup.json
+*.backup
+*.backup.*
+*.sqlite
+database.sqlite
+.n8n/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+
+# Generated evaluation results
+eval/results/
+
+# Generated PDF files (until reviewed)
+sample-data/*.pdf
+
+# Logs
+*.log
+
+# Docker/local data
+n8n_data/
